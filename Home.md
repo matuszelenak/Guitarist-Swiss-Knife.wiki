@@ -1,0 +1,17 @@
+# Guitarist's Swiss Knife
+
+The aim of this project is to create an Android app that would serve as a universal set of tools which a guitar player might need and desire. While there already _are_ applications for tuning, finding chords etc, a versatile app that would fulfill all of these tasks is impossible to find and therefore I decided to code one (having never coded for Android before)
+
+## Feature list
+A final list of planned features is still undecided, but I hope to implement these:
+* Tuner
+  * Supporting multiple visualizations (equalizer, gauge meter, chord-detection table)
+* Chord finding
+  * Determining the chord via modifiers, figuring out possible fingerings
+* Metronome
+* Web crawler
+  * A tool that would be able to fetch song data from popular sites and process it
+* Lessons
+  * Sets of exercises and tips for beginners
+
+
