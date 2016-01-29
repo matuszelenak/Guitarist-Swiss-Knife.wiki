@@ -20,3 +20,5 @@ A final list of planned features is still undecided, but I hope to implement the
   * Sets of exercises and tips for beginners
 
 Up-to-Date [Screenshots](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/Screenshots) of current version.
+
+[Documentation](https://people.ksp.sk/~matus/docs/) to .java files.
