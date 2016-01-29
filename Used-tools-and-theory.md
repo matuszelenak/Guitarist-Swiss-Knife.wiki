@@ -5,6 +5,7 @@ In case you are interested in the musical theory of tones, scales, chords and th
 * https://en.wikipedia.org/wiki/Musical_note
 * https://en.wikipedia.org/wiki/Scale_(music)
 * http://www.pianoclues.com/wordpress/2008/01/11/how-to-construct-chords/
+
 Or [combined together](https://people.ksp.sk/~matus/Music%20Theory%20by%20Justinguitar)
 
 The [tool](http://plasticity.szynalski.com/tone-generator.htm) I used for testing out the equalizer part:
