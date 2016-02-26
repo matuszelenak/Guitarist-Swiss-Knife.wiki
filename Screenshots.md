@@ -1,9 +1,7 @@
 **disclaimer : design is constantly a subject to change, currently I'm more focused on adding functionality**
 
-### Chord Activity
-<img src="https://people.ksp.sk/~matus/chord_land.png" width="350">
-<img src="https://people.ksp.sk/~matus/chord_port.png" height="350">
-
-### Tuner Activity
-<img src="https://people.ksp.sk/~matus/tuner_1.png" width="500">
-<img src="https://people.ksp.sk/~matus/tuner_2.png" width="500">
+<img src="https://github.com/matuszelenak/Guitarist-Swiss-Knife/blob/master/screenshots/chord_land.png?raw=true" width="350">
+<img src="https://github.com/matuszelenak/Guitarist-Swiss-Knife/blob/master/screenshots/equalizer_land.png?raw=true" width="350">
+<img src="https://github.com/matuszelenak/Guitarist-Swiss-Knife/blob/master/screenshots/gauge_land.png?raw=true" width="350">
+<img src="https://github.com/matuszelenak/Guitarist-Swiss-Knife/blob/master/screenshots/chord_port.png?raw=true" height="350">
+<img src="https://github.com/matuszelenak/Guitarist-Swiss-Knife/blob/master/screenshots/gauge_port.png?raw=true" height="350">
