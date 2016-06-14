@@ -14,8 +14,8 @@ A final list of planned features is still undecided, but I hope to implement the
 * Chord finding
   * Determining the chord via modifiers, figuring out possible fingerings
 * Metronome
-* Web crawler
-  * A tool that would be able to fetch song data from popular sites and process it
+* Song database
+  * database of songs with tools to add new ones directly or scrape them from known Internet sources
 * Lessons
   * Sets of exercises and tips for beginners
 
