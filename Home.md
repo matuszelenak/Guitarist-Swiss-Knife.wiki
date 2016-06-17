@@ -1,7 +1,7 @@
 # Guitarist's Swiss Knife
 
 ## Release
-The final release for the official project deadline can be found [here](https://github.com/matuszelenak/Guitarist-Swiss-Knife/releases)
+#The final release for the official project deadline can be found [here](https://github.com/matuszelenak/Guitarist-Swiss-Knife/releases)
 
 
 This project represents my work for the subject _Grade project_ in the second year of my studies at FMFI UK.
