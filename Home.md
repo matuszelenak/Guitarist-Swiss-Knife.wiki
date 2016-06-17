@@ -16,8 +16,6 @@ A final list of planned features is still undecided, but I hope to implement the
 * Metronome
 * Song database
   * database of songs with tools to add new ones directly or scrape them from known Internet sources
-* Lessons
-  * Sets of exercises and tips for beginners
 
 Up-to-Date [Screenshots](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/Screenshots) of current version.
 
