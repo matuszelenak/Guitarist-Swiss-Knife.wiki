@@ -5,11 +5,11 @@ You might need to enable "Unknown sources" option in your devices' settings.
 In case you wish to install the app using your PC, make sure you have Android Debug Bridge installed and then simply issue
 the command
 
->*adb install _path_to_pk_*
+>*adb install _path_to_apk_*
 
 or if you wish to install to your sdcard instead
 
->*adb install -s _path_to_pk_*
+>*adb install -s _path_to_apk_*
 
 # Launching the application
 Upon the launch of the application, you will be presented with a screen with a list of options:
