@@ -13,10 +13,10 @@ or if you wish to install to your sdcard instad
 
 # Launching the application
 Upon the launch of the application, you will be presented with a screen with a list of options:
-* [Metronome]()
-* [Tuner]()
-* [Chords]()
-* [Songs]()
+* [Metronome](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation#Metronome)
+* [Tuner](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation#Tuner)
+* [Chords](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation#Chords)
+* [Songs](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation#Songs)
 
 ## Metronome
 
