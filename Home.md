@@ -10,7 +10,7 @@
 This project represents my work for the subject _Grade project_ in the second year of my studies at FMFI UK.
 * **Student**: Matúš Zeleňák _matus.zelenak.gjh@gmail.com_
 * **Project supervisor**: RnDr. Richard Ostertág _ostertag@dcs.fmph.uniba.sk_
-* **Deadline**: ~May-June 2016
+* **Deadline**: 17.6.2016
 
 The aim of this project is to create an Android app that would serve as a universal set of tools which a (not only) guitar player might need and desire. While there already _are_ applications for tuning, finding chords etc, a versatile app that would fulfill all of these tasks is impossible to find and therefore I decided to code one (having never coded for Android before)
 
