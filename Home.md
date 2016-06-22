@@ -3,8 +3,9 @@
 ## Release
 ###The final release for the official project deadline can be found [here](https://github.com/matuszelenak/Guitarist-Swiss-Knife/releases)
 
-[User documentation](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation)
-[API Documentation](https://people.ksp.sk/~matus/docs/) to .java files.
+[User documentation](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation) 
+
+[API Documentation](https://people.ksp.sk/~matus/docs/)
 
 This project represents my work for the subject _Grade project_ in the second year of my studies at FMFI UK.
 * **Student**: Matúš Zeleňák _matus.zelenak.gjh@gmail.com_
