@@ -5,7 +5,7 @@
 
 [User documentation](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation) 
 
-[API Documentation](https://people.ksp.sk/~matus/docs/)
+[API Documentation](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/API-Documentation)
 
 This project represents my work for the subject _Grade project_ in the second year of my studies at FMFI UK.
 * **Student**: Matúš Zeleňák _matus.zelenak.gjh@gmail.com_
