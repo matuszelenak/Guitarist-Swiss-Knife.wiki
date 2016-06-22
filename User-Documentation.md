@@ -7,7 +7,7 @@ the command
 
 >*adb install _path_to_pk_*
 
-or if you wish to install to your sdcard instad
+or if you wish to install to your sdcard instead
 
 >*adb install -s _path_to_pk_*
 
@@ -190,8 +190,10 @@ This activity is triggered when you click on the item in the structure tree that
 
 The top bar contains control elements which enable you to:
 * Autoscroll the song in case it doesn't fit inside the screen space
-    * Use the scrollbar to set the speed of the autoscroll ![AutoScrollbar](https://people.ksp.sk/~matus/user_wiki_img/autoscroll_bar)
-    * Click the play/pause button to start/pause the autoscrolling ![Play/Pause](https://people.ksp.sk/~matus/user_wiki_img/playpause.png)
+    * Use the scrollbar to set the speed of the autoscroll 
+![AutoScrollbar](https://people.ksp.sk/~matus/user_wiki_img/autoscroll_bar)
+    * Click the play/pause button to start/pause the autoscrolling 
+![Play/Pause](https://people.ksp.sk/~matus/user_wiki_img/playpause.png)
 * Transpose the chords up/down provided there are any in the song ![Transpose](https://people.ksp.sk/~matus/user_wiki_img/transposing.png)
 
 The rest of the screen is taken by the song itself. You can scroll it manually and pinch-zoom it as you would do normally with other text in android OS.
