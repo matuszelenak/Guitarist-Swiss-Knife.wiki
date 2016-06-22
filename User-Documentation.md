@@ -79,7 +79,7 @@ Tapping it will cause the application to play the chord by strumming the strings
 Below the root tone field, there are groups of modifiers. By altering them by checking/unchecking, you are able to modify the constructed chord to your heart's pleasure (but still within the bounds of the music theory). The effects of the modifiers can be easily infered from their names, provided you have at least some knowledge of musical scales and chord patterns (e.g. checking the modifier _5#_ will add the 5th tone of the harmonic scale raised by a half tone).
 Some of these modifiers have bindings between them, which causes the behaviour of some of them to be dependend on other modifiers. Listing all of the implemented dependencies here would be exhausting and mostly useless, so we recommend playing around with the application to figure some of them out.
 
-![Modifiers](https://people.ksp.sk/~matus/user_wiki_img/Chord_modifiers.png)
+![Chord Modifiers](https://people.ksp.sk/~matus/user_wiki_img/Chord_modifiers.png)
 
 The bottom-most text field under the modifiers shows you the tones in the harmonic scale from which the chord is being derived.
 
