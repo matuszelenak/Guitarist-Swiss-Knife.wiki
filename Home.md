@@ -1,7 +1,7 @@
 # Guitarist's Swiss Knife
 
 ## Release
-#The final release for the official project deadline can be found [here](https://github.com/matuszelenak/Guitarist-Swiss-Knife/releases)
+###The final release for the official project deadline can be found [here](https://github.com/matuszelenak/Guitarist-Swiss-Knife/releases)
 
 
 This project represents my work for the subject _Grade project_ in the second year of my studies at FMFI UK.
@@ -23,4 +23,5 @@ A final list of planned features is still undecided, but I hope to implement the
 
 Up-to-Date [Screenshots](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/Screenshots) of current version.
 
-[Documentation](https://people.ksp.sk/~matus/docs/) to .java files.
+[User documentation](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/userdocs)
+[API Documentation](https://people.ksp.sk/~matus/docs/) to .java files.
