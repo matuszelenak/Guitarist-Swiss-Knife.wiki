@@ -116,7 +116,7 @@ The "folder" of the highest layer contains the list of "directories" labeled wit
 Each artist directory contains a list of album "directories" and each of those contains a list of song title "directories". Since there can be several types of music notations for each song, the song "directory" can offer several of these "types" listed.
 
 Clicking on the type brings up an activity inside which you can view and to some extent even modify the selected song.
-We will cover [this activity](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation/#song viewing) later.
+We will cover [this activity](https://github.com/matuszelenak/Guitarist-Swiss-Knife/wiki/User-Documentation/#song-viewing) later.
 
 Navigating to arbitrary (already visited) layers of the structure tree is possible by utilizing the row of buttons above the current list.
 
