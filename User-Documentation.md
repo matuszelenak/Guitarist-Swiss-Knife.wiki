@@ -1,6 +1,6 @@
 # Installing the application
 
-Since the application is not yet on the official Google Play store, you need to download the .apk file from the [release]() section of Github repository and install it manually.
+Since the application is not yet on the official Google Play store, you need to download the .apk file from the [release](https://github.com/matuszelenak/Guitarist-Swiss-Knife/releases) section of Github repository and install it manually.
 You might need to enable "Unknown sources" option in your devices' settings.
 In case you wish to install the app using your PC, make sure you have Android Debug Bridge installed and then simply issue
 the command
